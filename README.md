@@ -111,7 +111,7 @@ Third-party components remain subject to their respective licenses.
 
 See the following files for complete terms:
 
-- [English License](LICENSE)
+- [English License](LICENSE.md)
 - [Русская версия лицензии](LICENSE_RU.md)
 
 ## Contact
