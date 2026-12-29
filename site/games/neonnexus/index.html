@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="theme-color" content="#020204">
+<title>НЕОН НЕКСУС ПЕРЕГРУЗКА ЯДРА</title>
+
+<!-- ============================================================ -->
+<!-- ПОДКЛЮЧЕНИЕ ШРИФТОВ                                          -->
+<!-- 1) Пробуем локальные ./fonts/russo_one.ttf, ./fonts/exo_2.ttf -->
+<!-- 2) При неудаче — ./backup/russo_one_backup.ttf и т.п.         -->
+<!-- 3) При неудаче — Google Fonts                                 -->
+<!-- 4) При неудаче — системный sans-serif                         -->
+<!-- ============================================================ -->
+<script>
+(function() {
+  'use strict';
+
+  var FONT_CANDIDATES = [
+    {
+      family: 'Russo One',
+      weight: '400',
+      local: './fonts/russo_one.ttf',
+      backup: './backup/russo_one_backup.ttf',
+      testStr: 'ABCD12'
+    },
+    {
+      family: 'Exo 2',
+      weight: '300 700',
+      local: './fonts/exo_2.ttf',
+      backup: './backup/exo_2_backup.ttf',
+      testStr: 'ABCD12'
+    }
+  ];
+
+  console.log('[FONTS] ▶ Инициализация подключения шрифтов');
+  console.log('[FONTS] Всего кандидатов: ' + FONT_CANDIDATES.length);
+
+  // Пробуем загрузить шрифт по URL через FontFace API
+  function tryLoadFont(candidate, url, sourceLabel) {
+    return new Promise(function(resolve) {
+      try {
+        var face = new FontFace(
+          candidate.family,
+          'url("' + url + '") format("truetype")',
+          { weight: candidate.weight, style: 'normal' }
+        );
+        face.load().then(function(loaded) {
+          document.fonts.add(loaded);
+          console.log('[FONTS] ✔ ' + candidate.family +
+                      ' загружен из ' + sourceLabel + ': ' + url);
+          resolve(true);
+        }).catch(function(err) {
+          console.warn('[FONTS] ✖ Не удалось загрузить ' + candidate.family +
+                       ' из ' + sourceLabel + ': ' + url + ' — ' + err.message);
+          resolve(false);
+        });
+      } catch (e) {
+        console.warn('[FONTS] ✖ Ошибка FontFace для ' + candidate.family +
+                     ' (' + sourceLabel + '): ' + e.message);
+        resolve(false);
+      }
+    });
+  }
+
+  // Последовательно: local → backup → Google → fallback
+  function resolveFont(candidate) {
+    return tryLoadFont(candidate, candidate.local, 'основного пути')
+      .then(function(ok) {
+        if (ok) return { family: candidate.family, source: 'local' };
+        console.log('[FONTS] → Пробую резервную копию для ' + candidate.family);
+        return tryLoadFont(candidate, candidate.backup, 'backup');
+      })
+      .then(function(res) {
+        if (res && res.source) return res;
+        if (res === true) return { family: candidate.family, source: 'backup' };
+        console.log('[FONTS] → Локальные и backup недоступны для ' +
+                    candidate.family + ', попробую Google Fonts');
+        return { family: candidate.family, source: 'google' };
+      });
+  }
+
+  Promise.all(FONT_CANDIDATES.map(resolveFont)).then(function(results) {
+    var needGoogle = results.some(function(r) { return r.source === 'google'; });
+    if (!needGoogle) {
+      console.log('[FONTS] ✔ Все шрифты загружены локально (или из backup)');
+      return;
+    }
+    console.log('[FONTS] → Подключаю Google Fonts как fallback');
+    var link = document.createElement('link');
+    link.rel = 'stylesheet';
+    link.href = 'https://fonts.googleapis.com/css2?family=Russo+One&family=Exo+2:wght@300;500;700&display=swap';
+    link.onload = function() {
+      console.log('[FONTS] ✔ Google Fonts подключены');
+    };
+    link.onerror = function() {
+      console.warn('[FONTS] ✖ Google Fonts недоступны — используются системные sans-serif');
+    };
+    document.head.appendChild(link);
+  });
+})();
+</script>
+
+<link rel="stylesheet" href="./style.css">
+</head>
+<body data-theme="neon-blue" class="pre-lang">
+
+<div class="scanlines"></div>
+
+<div class="loading-screen" id="loading-screen">
+  <div class="loading-logo">
+    <div class="loading-orbit">
+      <span class="loading-ring"></span>
+      <span class="loading-ring reverse"></span>
+      <span class="loading-ring far"></span>
+    </div>
+    <span class="loading-atom">⚛️</span>
+  </div>
+  <div class="loading-bar-wrap">
+    <div class="loading-bar-fill" id="loading-bar-fill"></div>
+    <div class="loading-bar-glow"></div>
+    <div class="loading-percent" id="loading-percent">0%</div>
+  </div>
+</div>
+
+<div class="intro-screen" id="intro-screen">
+  <div class="intro-icon" id="intro-icon">
+    <img src="./images/logo.png" alt="Pompushka Games" onerror="this.parentNode.textContent='P'">
+  </div>
+  <div class="intro-text" id="intro-text"></div>
+  <div class="intro-text small" id="intro-subtext"></div>
+  <div class="intro-studio">POMPUSHKA GAMES STUDIO</div>
+  <div class="intro-presents" id="intro-presents"></div>
+</div>
+
+<div class="game-wrapper" id="game-wrapper">
+  <div class="hud-panel" id="hud-panel">
+
+    <div class="hud-scroll" id="hud-scroll-top">
+      <div class="game-title" id="game-title" data-i18n="title">НЕОН НЕКСУС<span data-i18n="subtitle">ПЕРЕГРУЗКА ЯДРА</span></div>
+
+      <div class="energy-box">
+        <div class="energy-val" id="score">0</div>
+        <div class="energy-label" data-i18n="energyLabel">ЭНЕРГИЯ ЯДРА</div>
+      </div>
+
+      <div class="stats-row">
+        <div class="stat-card"><div class="stat-val" id="cps">0</div><div class="stat-lbl" data-i18n="cpsLabel">В СЕКУНДУ</div></div>
+        <div class="stat-card" id="cpc-card"><div class="stat-val" id="cpc">1</div><div class="stat-lbl" data-i18n="cpcLabel">ЗА КЛИК</div><div class="stat-boost-note" id="cpc-boost-note" style="display:none;"></div></div>
+      </div>
+      <div class="buffs-bar" id="buffs-bar"></div>
+    </div>  
+
+    <div class="core-container" id="coreContainer">
+      <div class="core-ring"></div>
+      <div class="core-ring reverse"></div>
+      <div class="core-btn" id="clickBtn"><span class="core-emoji">⚛️</span></div>
+    </div>
+
+    <div class="hud-scroll hud-scroll-bottom" id="hud-scroll-bottom">
+      <div class="progress-section">
+        <div class="xp-info">
+          <span><span data-i18n="levelLabel">УРОВЕНЬ</span> <span id="level" class="lvl-num">1</span></span>
+          <span id="xp-text">0 / 100 ОП</span>
+        </div>
+        <div class="xp-track"><div class="xp-fill" id="xp-bar"></div></div>
+      </div>
+
+      <div class="gift-box">
+        🎁 <span data-i18n="giftLabel">БОНУС</span> <span class="gift-timer" id="gift-timer">5:00</span>
+      </div>
+
+      <button class="wheel-btn" id="wheel-btn">🎡 <span id="wheel-btn-text">ГЕНЕРАТОР</span></button>
+    </div>
+
+    <div class="hud-scroll-hint hud-scroll-hint-top" id="hud-hint-top"></div>
+    <div class="hud-scroll-hint hud-scroll-hint-bottom" id="hud-hint-bottom"></div>
+  </div>
+
+  <div class="main-panel">
+    <div class="nav-bar">
+      <div class="nav-item active" data-tab="upgrades" data-i18n="tabUpgrades">МОДУЛИ</div>
+      <div class="nav-item" data-tab="generators" data-i18n="tabGenerators">СЕРВЕРА</div>
+      <div class="nav-item" data-tab="games" data-i18n="tabGames">МИНИ-ИГРЫ</div>
+      <div class="nav-item" data-tab="achievements" data-i18n="tabAchievements">ДОСТИЖЕНИЯ</div>
+      <div class="nav-item" data-tab="rebirth" data-i18n="tabRebirth">ПЕРЕРОЖДЕНИЕ</div>
+      <div class="nav-item" data-tab="profile" data-i18n="tabProfile">ПРОФИЛЬ</div>
+      <button class="settings-btn" id="settingsBtn" title="Настройки">⚙️</button>
+    </div>
+    <div class="content-wrapper">
+      <div class="scroll-hint scroll-hint-top" id="scroll-hint-top"></div>
+      <div id="content-area" class="content-scroll"></div>
+      <div class="scroll-hint scroll-hint-bottom" id="scroll-hint-bottom"></div>
+    </div>
+  </div>
+</div>
+
+<div class="toast-container" id="toasts"></div>
+<div id="modal-root"></div>
+
+<script src="./script.js"></script>
+
+</body>
+</html>
