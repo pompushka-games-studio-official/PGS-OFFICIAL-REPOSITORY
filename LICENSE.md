@@ -50,6 +50,16 @@ Unauthorized use of protected materials may result in appropriate legal action a
 
 All rights not expressly granted are reserved by Pompuska Games Studio or the respective rights holders.
 
+## 8. Third-Party Content and Assets
+
+This license applies only to materials owned by Pompuska Games Studio (PGS) or materials for which PGS holds the necessary rights.
+
+Third-party materials, including but not limited to fonts, music, sound effects, images, illustrations, libraries, and other assets, remain the property of their respective owners and are governed by their original licenses or applicable permissions.
+
+Nothing in this license transfers ownership of third-party materials to PGS or grants PGS the right to sublicense such materials beyond the permissions provided by their respective licenses.
+
+PGS does not claim exclusive ownership of third-party content incorporated into its projects.
+
 ---
 
 **Pompuska Games Studio (PGS)**  
