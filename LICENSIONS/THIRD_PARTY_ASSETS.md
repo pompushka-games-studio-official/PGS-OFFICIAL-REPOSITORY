@@ -1,11 +1,11 @@
 THIRD-PARTY ASSETS
 
 Pompuska Games Studio (PGS)
-Last updated: December 30, 2026
+Last Updated: December 30, 2026
 
-This document lists third-party assets used in PGS websites, games, software and other projects.
+This document lists third-party materials used in PGS websites, games, software and other projects.
 
-Third-party assets remain subject to their respective licenses and terms of use. The PGS Proprietary License does not override or replace the licenses of third-party materials.
+All third-party materials remain subject to their respective licenses and terms of use. The PGS Proprietary License does not override or replace the licenses of third-party materials.
 
 ---
 
@@ -13,76 +13,185 @@ Third-party assets remain subject to their respective licenses and terms of use.
 
 All fonts listed below were obtained from Google Fonts.
 
-Font| Project| Author / Source| License| Status
-Cormorant| Культ – Пробуждение Плоти| Google Fonts| SIL Open Font License 1.1| Verified
-Kelly Slab| Культ – Пробуждение Плоти| Google Fonts| SIL Open Font License 1.1| Verified
-Russo One| Культ – Пробуждение Плоти; НЕОН НЕКСУС – ПЕРЕГРУЗКА ЯДРА| Google Fonts| SIL Open Font License 1.1| Verified
-Exo 2| НЕОН НЕКСУС – ПЕРЕГРУЗКА ЯДРА| Google Fonts| SIL Open Font License 1.1| Verified
-Unbounded| PGS Website| Google Fonts| SIL Open Font License 1.1| Verified
-Inter| PGS Website| Google Fonts| SIL Open Font License 1.1| Verified
-Noto Color Emoji| PGS Website| Google Fonts| SIL Open Font License 1.1| Verified
+Cormorant
 
-Font license information
+- Project: CULT – AWAKENING OF THE FLESH
+- Source: Google Fonts
+- License: SIL Open Font License 1.1
+- Status: Verified
+
+Kelly Slab
+
+- Project: CULT – AWAKENING OF THE FLESH
+- Source: Google Fonts
+- License: SIL Open Font License 1.1
+- Status: Verified
+
+Russo One
+
+- Projects:
+  - CULT – AWAKENING OF THE FLESH
+  - NEON NEXUS – CORE OVERLOAD
+- Source: Google Fonts
+- License: SIL Open Font License 1.1
+- Status: Verified
+
+Exo 2
+
+- Project: NEON NEXUS – CORE OVERLOAD
+- Source: Google Fonts
+- License: SIL Open Font License 1.1
+- Status: Verified
+
+Unbounded
+
+- Project: PGS Official Website
+- Source: Google Fonts
+- License: SIL Open Font License 1.1
+- Status: Verified
+
+Inter
+
+- Project: PGS Official Website
+- Source: Google Fonts
+- License: SIL Open Font License 1.1
+- Status: Verified
+
+Noto Color Emoji
+
+- Project: PGS Official Website
+- Source: Google Fonts
+- License: SIL Open Font License 1.1
+- Status: Verified
+
+Font Licensing Information
 
 The SIL Open Font License 1.1 generally permits the use, embedding, modification and redistribution of fonts, subject to its conditions.
 
-The applicable copyright notices and complete license texts must accompany distributed font files.
+When distributing font files, the applicable copyright notices and complete license texts must be preserved.
 
-Original font licenses must be preserved. Modified fonts must comply with the Reserved Font Name provisions where applicable.
+Original font licenses must remain intact. Modified fonts must comply with the Reserved Font Name provisions where applicable.
 
 Official source: https://fonts.google.com/
 
 ---
 
-2. Audio and Sound Effects
+2. Music and Sound Effects
 
 Zvukipro
 
-Asset| Project| Author / Source| License / Terms| Status
-Various sound effects| PGS Browser Games| Zvukipro.com; individual authors not yet identified| Zvukipro Site Usage Terms| Needs review
+- Assets: Various sound effects
+- Project: PGS Browser Games
+- Source: Zvukipro.com
+- Individual Authors: Not yet identified
+- License / Terms: Zvukipro Website Terms of Use
+- Status: Needs Review
 
 Source: https://zvukipro.com/
 
-The website's usage terms describe permissions for using and processing downloaded sounds in personal creative works and publishing those works on platforms such as YouTube and SoundCloud. The terms also request attribution to Zvukipro.com.
+The website's terms describe permissions for using and processing downloaded sounds in personal creative works and publishing such works on platforms such as YouTube and SoundCloud. The website also requests attribution to Zvukipro.com.
 
 However, the terms prohibit distributing the sound files themselves through publications or downloadable archives.
 
-Pending clarification: Whether the existing permissions cover browser games hosted publicly by PGS, where audio files are downloaded by players from the website, and whether they cover downloadable game builds.
+Pending clarification:
+
+Whether the existing permissions cover publicly hosted PGS browser games in which players download audio files from the website, as well as downloadable game builds.
 
 Until this is clarified, the applicable permissions should be treated as requiring further review.
 
 Freesound
 
-Asset| Project| Author / Source| License| Status
-Track 1| PGS Projects — exact project to be confirmed| Unknown| Unknown| Unverified
-Track 2| PGS Projects — exact project to be confirmed| Unknown| Unknown| Unverified
-Track 3| PGS Projects — exact project to be confirmed| Unknown| Unknown| Unverified
-Track 4| PGS Projects — exact project to be confirmed| Unknown| Unknown| Unverified
-Track 5| PGS Projects — exact project to be confirmed| Unknown| Unknown| Unverified
-Various sound effects (including functional UI sounds)| PGS Projects — exact project to be confirmed| Unknown| Unknown| Unverified
+The following audio files and sound effects were previously obtained from Freesound. Their original source pages and individual licenses have not yet been identified.
+
+Track 1
+
+- Project: PGS Projects — exact project to be confirmed
+- Source: Freesound
+- Author: Unknown
+- License: Unknown
+- Status: Unverified
+
+Track 2
+
+- Project: PGS Projects — exact project to be confirmed
+- Source: Freesound
+- Author: Unknown
+- License: Unknown
+- Status: Unverified
+
+Track 3
+
+- Project: PGS Projects — exact project to be confirmed
+- Source: Freesound
+- Author: Unknown
+- License: Unknown
+- Status: Unverified
+
+Track 4
+
+- Project: PGS Projects — exact project to be confirmed
+- Source: Freesound
+- Author: Unknown
+- License: Unknown
+- Status: Unverified
+
+Track 5
+
+- Project: PGS Projects — exact project to be confirmed
+- Source: Freesound
+- Author: Unknown
+- License: Unknown
+- Status: Unverified
+
+Other Sound Effects
+
+- Project: PGS Projects — exact project to be confirmed
+- Source: Freesound
+- Authors: Unknown
+- License: Unknown
+- Status: Unverified
 
 Source platform: https://freesound.org/
 
-The original asset names, authors, individual source pages and license types have not yet been identified.
+The original filenames, authors, individual source pages and license types have not yet been identified.
 
-Freesound assets may have different licenses, including Creative Commons variants. The license of each individual asset must be verified separately.
+Freesound assets may be distributed under different licenses, including various Creative Commons licenses. Each individual asset must be checked separately.
 
-No specific license or permission is assumed for the unidentified files.
+No specific license or permission is assumed for unidentified files.
 
 ---
 
 3. Images and Graphics
 
-Asset| Project| Author / Source| License| Status
-Various images and graphics| PGS Website| Original sources not yet identified| Unknown| Unverified
-Various images and graphics| PGS Games| Original sources not yet identified| Unknown| Unverified
-Other externally sourced visual materials| PGS Projects| Unknown| Unknown| Unverified
+Some visual materials used in PGS projects were found through Google Images. Their original sources and applicable licenses have not yet been fully identified.
 
-Some visual materials were found through Google Images.
+Website Images and Graphics
+
+- Project: PGS Official Website
+- Source: Not yet identified
+- Author: Unknown
+- License: Unknown
+- Status: Unverified
+
+Game Images and Graphics
+
+- Project: PGS Games
+- Source: Not yet identified
+- Author: Unknown
+- License: Unknown
+- Status: Unverified
+
+Other Visual Materials
+
+- Project: PGS Projects
+- Source: Not yet identified
+- Author: Unknown
+- License: Unknown
+- Status: Unverified
 
 Google Images is a search service and does not grant usage rights to the images displayed in its results.
 
-Original sources, authors and applicable licenses must be identified individually.
+The original sources, authors and applicable licenses must be identified individually.
 
 Reverse image search may be used to help locate original sources.
 
@@ -90,22 +199,27 @@ Reverse image search may be used to help locate original sources.
 
 4. Other Third-Party Materials
 
-Asset / Component| Project| Author / Source| License| Status
-Additional third-party materials| PGS Projects| Not yet identified| Not yet identified| Needs review
+Additional third-party libraries, resources, tools and materials may be documented here as they are identified.
 
-This section will be updated when additional third-party libraries, assets, tools or materials are identified.
+Additional Materials
+
+- Project: PGS Projects
+- Source: Not yet identified
+- Author: Not yet identified
+- License: Not yet identified
+- Status: Needs Review
 
 ---
 
-5. Status Legend
+5. Status Definitions
 
 - Verified — The source and applicable license have been identified.
 - Attribution Required — The asset requires author or source attribution.
 - Permission Required — Explicit permission from the relevant rights holder is required.
 - Unverified — The original source, author or license has not yet been confirmed.
-- Needs review — The applicable terms or permitted usage require further clarification.
+- Needs Review — The applicable terms or permitted uses require further clarification.
 - Replaced — The original asset has been replaced with another asset.
-- Not applicable — No third-party license applies to the material.
+- Not Applicable — No third-party license applies to the material.
 
 ---
 
@@ -120,6 +234,8 @@ The presence of an asset in a PGS project does not imply that PGS owns the asset
 All third-party materials must be used in accordance with their respective licenses, permissions and applicable terms of use.
 
 This document is maintained as a record of identified third-party materials and their licensing status. It may be updated as additional sources and permissions are verified.
+
+---
 
 Pompuska Games Studio (PGS)
 Copyright © 2026 Pompuska Games Studio.
