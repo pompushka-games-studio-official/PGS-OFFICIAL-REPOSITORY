@@ -46,8 +46,8 @@
 
 Полные условия доступны в следующих файлах:
 
-- [Английская версия лицензии](LICENSIONS/LICENSE.md)
-- [Русская версия лицензии](LICENSIONS/LICENSE_RU.md)
+- [Английская версия лицензии](LICENSES/LICENSE.md)
+- [Русская версия лицензии](LICENSES/LICENSE_RU.md)
 
 ## Контакты
 
@@ -111,8 +111,8 @@ Third-party components remain subject to their respective licenses.
 
 See the following files for complete terms:
 
-- [English License](LICENSIONS/LICENSE.md)
-- [Русская версия лицензии](LICENSIONS/LICENSE_RU.md)
+- [English License](LICENSES/LICENSE.md)
+- [Русская версия лицензии](LICENSES/LICENSE_RU.md)
 
 ## Contact
 
